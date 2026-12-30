@@ -27,14 +27,9 @@ DeepSeek Harness 插件：给自动生成的文档按你的名字和生成日期
 ```powershell
 # 1) 按包名（发布到 npm 之后）
 dsh plugin --profile desktop add dsh-office-meta-stamp
-
-# 2) 本地目录（开发时用）
-dsh plugin --profile desktop add link:"D:\Plugins\dsh-office-meta-stamp"
-
-# 3) Web 侧栏「插件 → 添加插件」里贴包名 / Git 地址 / 本地目录
 ```
 
-`link:` 只建目录联接，不复制文件。插件零依赖，所以本地链接安装不需要额外解析任何包。
+也可以在 Web 侧栏「插件 → 添加插件」里贴包名 / Git 地址。
 
 装完**重启一次 DSH**：Host 侧插件只在启动时加载。
 
